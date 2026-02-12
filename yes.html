@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta name="theme-color" content="#edc1e5">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>¡Dijiste que sí! ❤️</title>
+    <link rel="stylesheet" href="./yes.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hearts" id="hearts"></div>
+    <div class="container">
+        <h1>¡Sabía que dirías que sí! 💖</h1>
+        <div class="gif-container">
+            <img src="https://i.pinimg.com/originals/98/68/f5/9868f557c0c3049734ea8164d38b67c9.gif" alt="gif">
+        </div>
+        <a href="galeria.html" class="btn-galeria">Mira mi Tesoro 💕</a>
+    </div>
+    <!-- autoria -->
+    <div class="autoria">
+        <p>❤️Hecho por KiKe❤️</p>
+    </div>
+    <script>
+        // Crear corazones cayendo
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            document.getElementById('hearts').appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+
+        // Crear corazones cada 300ms
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
